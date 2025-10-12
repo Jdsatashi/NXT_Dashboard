@@ -22,7 +22,7 @@ export default function UploadForm() {
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ service: "celpip", fileName: file.name }),
+          body: JSON.stringify({ service: "celpip", file_name: file.name }),
         }
       );
 
